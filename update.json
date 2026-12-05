@@ -1,6 +1,6 @@
 {
-  "version": "3.1.7",
-  "build": 37,
-  "apkUrl": "https://github.com/diwashkattel7890-eng/daily-poisa-releases/releases/download/v3.1.7/daily_paisa_v3.1.7.apk",
-  "notes": "Advanced dashboard UI, profile photo upload/change/delete, notification controls, This Month default date ranges, safer transaction reset with automatic cloud backup, account type icons, and Tools Roadmap removed."
+  "version": "6.0.0",
+  "build": 58,
+  "apkUrl": "https://github.com/diwashkattel7890-eng/daily-poisa-releases/releases/download/v6.0.0/daily_paisa_v6.0.0.apk",
+  "notes": "Per-user Dark/Light Mode (default Light), per-user in-app notification preferences, consistent Emerald Material theme, Himalayan splash screen, biometric compatibility and Google Sign-In diagnostics. Google Sign-In requires the release signing SHA-1 to be added in Firebase Console and a refreshed google-services.json."
 }
