@@ -2,10 +2,5 @@
   "version": "6.0.0",
   "build": 58,
   "apkUrl": "https://github.com/diwashkattel7890-eng/daily-poisa-releases/releases/download/v6.0.0/daily_paisa_v6.0.0.apk",
-  "notes": "### What's New in v6.0.0
-- Per-user Dark/Light Mode (default Light)
-- Per-user in-app notification preferences
-- Consistent Emerald Material theme
-- Himalayan splash screen
-- Biometric compatibility and Google Sign-In diagnostics"
+  "notes": "Per-user Dark/Light Mode (default Light), per-user in-app notification preferences, consistent Emerald Material theme, Himalayan splash screen, biometric compatibility and Google Sign-In diagnostics. Google Sign-In requires the release signing SHA-1 to be added in Firebase Console and a refreshed google-services.json."
 }
